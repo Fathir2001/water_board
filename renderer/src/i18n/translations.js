@@ -1,6 +1,6 @@
 export const translations = {
   en: {
-    appTitle: "Water Board Billing",
+    appTitle: "Water Board System",
     appSubtitle: "Offline Local Management",
     login: "Login",
     username: "Username",
@@ -103,7 +103,7 @@ export const translations = {
     restoreCompleted: "Database restored successfully."
   },
   ta: {
-    appTitle: "நீர் வாரியம் கட்டண நிர்வாகம்",
+    appTitle: "நீர் வாரியம் அமைப்பு",
     appSubtitle: "இணையம் இன்றி உள்ளூர் நிர்வாகம்",
     login: "உள்நுழைவு",
     username: "பயனர் பெயர்",

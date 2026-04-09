@@ -3,6 +3,7 @@ import dayjs from "dayjs";
 import { jsPDF } from "jspdf";
 
 import { translations } from "./i18n/translations";
+import appLogo from "./assets/logos/app-logo.png";
 
 const NAV_ITEMS = [
   { key: "dashboard", labelKey: "dashboard" },
@@ -306,6 +307,7 @@ function LoginPage({ t, language, onLanguageChange, onLogin, onError }) {
     <div className="login-screen">
       <div className="login-panel">
         <div className="login-header">
+          <img src={appLogo} alt="Water Board System logo" className="login-logo" />
           <h1>{t("appTitle")}</h1>
           <p>{t("appSubtitle")}</p>
         </div>
@@ -353,6 +355,7 @@ function Sidebar({ t, admin, activePage, onNavigate, onLogout }) {
   return (
     <aside className="sidebar">
       <div className="sidebar-brand">
+        <img src={appLogo} alt="Water Board System logo" className="brand-logo" />
         <h2>{t("appTitle")}</h2>
         <p>{admin.username}</p>
       </div>

@@ -20,6 +20,11 @@
     "billing"
   ],
   "license": "MIT",
+  "author": {
+    "name": "Rifthan Fathir",
+    "url": "https://fathir2001.github.io/Portfolio/"
+  },
+  "homepage": "https://fathir2001.github.io/Portfolio/",
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "better-sqlite3": "^11.7.0",
@@ -38,8 +43,9 @@
     "wait-on": "^8.0.1"
   },
   "build": {
-    "appId": "com.local.waterboard.billing",
-    "productName": "Water Board Billing",
+    "appId": "com.fathir.WaterBoardSystem",
+    "productName": "Water Board System",
+    "copyright": "© Rifthan Fathir",
     "directories": {
       "output": "release"
     },
@@ -50,7 +56,9 @@
     ],
     "win": {
       "target": "nsis",
-      "artifactName": "WaterBoardBilling-${version}.exe"
+      "artifactName": "WaterBoardSystem.exe",
+      "icon": "build/assets/icons/app-icon.png",
+      "publisherName": "Rifthan Fathir"
     },
     "asarUnpack": [
       "**/*.node"
