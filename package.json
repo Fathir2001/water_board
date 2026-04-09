@@ -57,7 +57,7 @@
     "win": {
       "target": "nsis",
       "artifactName": "WaterBoardSystem.exe",
-      "icon": "build/assets/icons/app-icon.png",
+      "icon": "build/assets/icons/app-icon.ico",
       "publisherName": "Rifthan Fathir"
     },
     "asarUnpack": [
@@ -65,7 +65,9 @@
     ],
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "build/assets/icons/installer.ico",
+      "uninstallerIcon": "build/assets/icons/uninstaller.ico"
     }
   }
 }
