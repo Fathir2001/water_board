@@ -5,6 +5,7 @@ const { initializeDatabase, closeDatabase } = require("./db/database");
 const { registerIpcHandlers } = require("./ipc/registerIpcHandlers");
 
 const isDevelopment = Boolean(process.env.VITE_DEV_SERVER_URL);
+const appWindowIcon = path.join(__dirname, "assets", "app-icon.png");
 
 function createMainWindow() {
   const mainWindow = new BrowserWindow({
@@ -13,6 +14,7 @@ function createMainWindow() {
     minWidth: 1100,
     minHeight: 700,
     backgroundColor: "#f4f7fb",
+    icon: appWindowIcon,
     webPreferences: {
       preload: path.join(__dirname, "preload.js"),
       contextIsolation: true,
