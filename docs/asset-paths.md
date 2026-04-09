@@ -16,7 +16,7 @@ Use these locations for design files.
 
 - `build/assets/icons/`:
   - Put Windows icon files here:
-    - `app.ico` (main app/exe icon)
+    - `app-icon.ico` (main app/exe icon)
     - `installer.ico` (NSIS installer icon)
     - `uninstaller.ico` (NSIS uninstaller icon)
 
@@ -28,5 +28,5 @@ Use these locations for design files.
 
 ## Recommended Windows Icon Specs
 
-- `app.ico` should include multiple sizes in one file:
+- `app-icon.ico` should include multiple sizes in one file:
   - 16x16, 24x24, 32x32, 48x48, 64x64, 128x128, 256x256.
